@@ -1,0 +1,16 @@
+class Solution {
+public:
+    vector<int> sortArrayByParity(vector<int>& nums) {
+        int i=0;
+        int temp;
+        for(int j=0;j<nums.size();j++){
+            if(nums[j] % 2 == 0 ){
+                temp = nums[i];
+                nums[i]=nums[j];
+                nums[j]=temp;
+                i++;
+            }
+        }
+        return nums;
+    }
+};
