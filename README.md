@@ -28,6 +28,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0922-sort-array-by-parity-ii) |
@@ -55,6 +56,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0496-next-greater-element-i) |
+| [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0771-jewels-and-stones) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -191,6 +193,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0206-reverse-linked-list) |
+| [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -273,6 +276,7 @@
 ## Design
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 | [0901-online-stock-span](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0933-number-of-recent-calls) |
 ## Queue
@@ -299,4 +303,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0141-linked-list-cycle) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
