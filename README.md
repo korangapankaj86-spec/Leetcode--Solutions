@@ -27,6 +27,7 @@
 | [0506-relative-ranks](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0706-design-hashmap) |
