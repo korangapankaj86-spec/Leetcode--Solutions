@@ -32,6 +32,7 @@
 | [0706-design-hashmap](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0905-sort-array-by-parity) |
+| [0908-smallest-range-i](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -124,6 +125,7 @@
 | [0013-roman-to-integer](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0268-missing-number) |
+| [0908-smallest-range-i](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0908-smallest-range-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Trie
