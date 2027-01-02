@@ -14,6 +14,7 @@
 | [0035-search-insert-position](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0217-contains-duplicate) |
@@ -51,6 +52,7 @@
 | [0013-roman-to-integer](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0268-missing-number) |
@@ -150,6 +152,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0268-missing-number) |
@@ -168,6 +171,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -214,6 +218,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -315,4 +320,8 @@
 | ------- |
 | [0705-design-hashset](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0706-design-hashmap) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/korangapankaj86-spec/Leetcode--Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
